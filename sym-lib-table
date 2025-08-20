@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Grape32UnleasedExpansion")(type "KiCad")(uri "${KIPRJMOD}/Grape32UnleasedExpansion.kicad_sym")(options "")(descr ""))
+)

@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Grape32UnleasedExpansion")(type "KiCad")(uri "${KIPRJMOD}/Grape32UnleasedExpansion.pretty")(options "")(descr ""))
+)
