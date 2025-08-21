@@ -547,7 +547,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "pdf_sold_s",
+      "plot": ".build/gerber/cxt",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",

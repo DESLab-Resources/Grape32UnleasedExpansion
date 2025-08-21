@@ -5227,7 +5227,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "PMOS"
+		(property "Value" "BSS138L"
 			(at 215.9 50.7999 0)
 			(effects
 				(font
