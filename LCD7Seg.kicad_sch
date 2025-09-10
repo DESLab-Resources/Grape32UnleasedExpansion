@@ -5516,7 +5516,7 @@
 				)
 			)
 		)
-		(property "Value" "LCD <=> 7SEG"
+		(property "Value" "7SEG <=> LCD"
 			(at 59.69 111.76 0)
 			(effects
 				(font
