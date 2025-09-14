@@ -547,7 +547,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": ".build/pdf/views",
+      "plot": ".build/gerber/cxt/",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",
@@ -564,8 +564,8 @@
       "field_delimiter": ",",
       "keep_line_breaks": false,
       "keep_tabs": false,
-      "name": "---",
-      "ref_delimiter": "",
+      "name": "CSV",
+      "ref_delimiter": ",",
       "ref_range_delimiter": "",
       "string_delimiter": "\""
     },
@@ -792,7 +792,7 @@
     ],
     [
       "314d1b3d-dcf4-4fc0-ae56-7710ff8db3a1",
-      "GPIO LED"
+      "GPIO"
     ],
     [
       "cd82bbbf-5b17-4a42-93af-53c7de8fcf86",
