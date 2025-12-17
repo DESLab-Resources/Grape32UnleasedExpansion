@@ -113,7 +113,7 @@
 			(mirror no)
 			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory ".build/gerber/cxt/")
+			(outputdirectory ".build/gerber/cxt_16_12_2025/")
 		)
 	)
 	(net 0 "")
