@@ -4454,6 +4454,24 @@
 				(hide yes)
 			)
 		)
+		(property "Link" ""
+			(at 243.84 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 243.84 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "3"
 			(uuid "d1ea7f07-e5c7-40da-97c7-b0522fbc0185")
 		)
@@ -4592,6 +4610,24 @@
 				(hide yes)
 			)
 		)
+		(property "Link" ""
+			(at 102.87 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 102.87 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "3"
 			(uuid "146f2123-b591-4c90-8c52-e30a901d524d")
 		)
@@ -4689,6 +4725,24 @@
 				(hide yes)
 			)
 		)
+		(property "Link" ""
+			(at 48.26 135.89 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 48.26 135.89 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "24c85101-26b3-4c6b-99b6-de46ec89f18b")
 		)
@@ -4712,7 +4766,6 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "324df572-fa49-41b9-9014-809ed0b62d4f")
 		(property "Reference" "RV1"
 			(at 86.36 60.9599 0)
@@ -4723,7 +4776,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LCD CONTRAST"
+		(property "Value" "VAR RES"
 			(at 86.36 63.4999 0)
 			(effects
 				(font
@@ -4757,6 +4810,23 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Link" ""
+			(at 88.9 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" "LCD CONSTRAST"
+			(at 78.74 66.294 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "3"
@@ -4822,6 +4892,24 @@
 		)
 		(property "Description" "Resistor, US symbol"
 			(at 48.26 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Link" ""
+			(at 48.26 153.67 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 48.26 153.67 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4899,6 +4987,24 @@
 				(hide yes)
 			)
 		)
+		(property "Link" ""
+			(at 185.42 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 185.42 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "981eb7eb-0a7a-4ff6-afd3-8f0efbd6ca97")
 		)
@@ -4959,6 +5065,24 @@
 		)
 		(property "Description" "Resistor, US symbol"
 			(at 48.26 189.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Link" ""
+			(at 48.26 189.23 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 48.26 189.23 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5028,6 +5152,24 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
+			(at 233.68 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Link" ""
+			(at 233.68 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
 			(at 233.68 97.79 0)
 			(effects
 				(font
@@ -5106,6 +5248,24 @@
 				(hide yes)
 			)
 		)
+		(property "Link" ""
+			(at 172.72 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 172.72 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "50b2031b-17a8-4c10-bbd2-56e601951983")
 		)
@@ -5166,6 +5326,24 @@
 		)
 		(property "Description" "Resistor, US symbol"
 			(at 48.26 180.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Link" ""
+			(at 48.26 180.34 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 48.26 180.34 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5243,6 +5421,24 @@
 				(hide yes)
 			)
 		)
+		(property "Link" ""
+			(at 184.15 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 184.15 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "2c1037b7-fba2-4634-942e-2218d6800a9c")
 		)
@@ -5304,6 +5500,24 @@
 		)
 		(property "Description" "Resistor, US symbol"
 			(at 162.56 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Link" ""
+			(at 162.56 101.6 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 162.56 101.6 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5378,6 +5592,24 @@
 				(hide yes)
 			)
 		)
+		(property "Link" ""
+			(at 48.26 162.56 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 48.26 162.56 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "5c551c1b-86ad-47ff-8f2c-3addadae9f07")
 		)
@@ -5438,6 +5670,24 @@
 		)
 		(property "Description" "Resistor, US symbol"
 			(at 48.26 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Link" ""
+			(at 48.26 144.78 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 48.26 144.78 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5507,6 +5757,24 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
+			(at 171.45 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Link" ""
+			(at 171.45 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
 			(at 171.45 96.52 0)
 			(effects
 				(font
@@ -5585,6 +5853,24 @@
 				(hide yes)
 			)
 		)
+		(property "Link" ""
+			(at 246.38 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 246.38 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "f11ba809-832e-4cd2-b732-00619e01d33a")
 		)
@@ -5653,6 +5939,24 @@
 				(hide yes)
 			)
 		)
+		(property "Link" ""
+			(at 67.31 45.72 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 67.31 45.72 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "41c76c20-1c77-455f-8d64-ccbc86e14bad")
 		)
@@ -5713,6 +6017,24 @@
 			)
 		)
 		(property "Description" "Switch, dual pole double throw, separate symbols"
+			(at 63.5 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Link" ""
+			(at 63.5 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
 			(at 63.5 100.33 0)
 			(effects
 				(font
@@ -5897,6 +6219,24 @@
 				(hide yes)
 			)
 		)
+		(property "Link" ""
+			(at 181.61 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 181.61 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "3"
 			(uuid "2db817c9-b58b-41aa-a582-e28001b022df")
 		)
@@ -5997,6 +6337,24 @@
 				(hide yes)
 			)
 		)
+		(property "Link" ""
+			(at 182.88 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 182.88 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "3"
 			(uuid "50b96658-dffa-49b2-9494-02e9d26abd62")
 		)
@@ -6061,6 +6419,24 @@
 		)
 		(property "Description" "Resistor, US symbol"
 			(at 224.79 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Link" ""
+			(at 224.79 102.87 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 224.79 102.87 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6165,6 +6541,24 @@
 				(hide yes)
 			)
 		)
+		(property "Link" ""
+			(at 245.11 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 245.11 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "3"
 			(uuid "c495c91f-d4ba-4fd9-b485-7fb3202e068a")
 		)
@@ -6236,6 +6630,24 @@
 				(hide yes)
 			)
 		)
+		(property "Link" ""
+			(at 226.06 45.72 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 226.06 45.72 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "6e9f611a-0f58-481c-8d11-cfd78c9be2c6")
 		)
@@ -6296,6 +6708,24 @@
 		)
 		(property "Description" "Resistor, US symbol"
 			(at 48.26 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Link" ""
+			(at 48.26 171.45 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 48.26 171.45 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6437,6 +6867,24 @@
 				(hide yes)
 			)
 		)
+		(property "Link" ""
+			(at 48.26 127 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 48.26 127 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "0c361077-f30d-422a-82ea-e4917c6bb827")
 		)
@@ -6498,6 +6946,24 @@
 		)
 		(property "Description" "Resistor, US symbol"
 			(at 163.83 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Link" ""
+			(at 163.83 44.45 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 163.83 44.45 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6568,6 +7034,24 @@
 			)
 		)
 		(property "Description" "LCD 16x2 Alphanumeric , 8 bit parallel bus, 5V VDD"
+			(at 49.53 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Link" ""
+			(at 49.53 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
 			(at 49.53 53.34 0)
 			(effects
 				(font
@@ -6688,6 +7172,24 @@
 				(hide yes)
 			)
 		)
+		(property "Link" ""
+			(at 247.65 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 247.65 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "be7aa0e9-6c2d-4f72-af14-b1b6c04e5963")
 		)
@@ -6750,6 +7252,24 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
+			(at 234.95 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Link" ""
+			(at 234.95 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
 			(at 234.95 40.64 0)
 			(effects
 				(font

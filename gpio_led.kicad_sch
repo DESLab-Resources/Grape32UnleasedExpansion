@@ -3189,7 +3189,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "00ad878b-2c3c-4981-a0d3-df14a4172021")
-		(property "Reference" "D4"
+		(property "Reference" "LED3"
 			(at 75.8825 72.39 0)
 			(effects
 				(font
@@ -3197,7 +3197,7 @@
 				)
 			)
 		)
-		(property "Value" "LED3"
+		(property "Value" "LED"
 			(at 75.8825 74.93 0)
 			(effects
 				(font
@@ -3241,6 +3241,24 @@
 				(hide yes)
 			)
 		)
+		(property "Link" ""
+			(at 77.47 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 77.47 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "8810730b-f4f8-40b8-ac46-bbf825081eff")
 		)
@@ -3250,7 +3268,7 @@
 		(instances
 			(project "Grape32UnleasedExpansionV0"
 				(path "/fede4f70-0c6a-45b2-b834-d6b4fb2024b6/314d1b3d-dcf4-4fc0-ae56-7710ff8db3a1"
-					(reference "D4")
+					(reference "LED3")
 					(unit 1)
 				)
 			)
@@ -3309,6 +3327,24 @@
 				(hide yes)
 			)
 		)
+		(property "Link" ""
+			(at 204.47 123.19 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 204.47 123.19 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "ed4fa037-ec0b-458d-8aaa-ff5f6e6fe670")
 		)
@@ -3334,7 +3370,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "10b6397a-cbc0-43f0-b7c6-4cc0a59532c9")
-		(property "Reference" "D3"
+		(property "Reference" "LED2"
 			(at 75.8825 59.69 0)
 			(effects
 				(font
@@ -3342,7 +3378,7 @@
 				)
 			)
 		)
-		(property "Value" "LED2"
+		(property "Value" "LED"
 			(at 75.8825 62.23 0)
 			(effects
 				(font
@@ -3386,6 +3422,24 @@
 				(hide yes)
 			)
 		)
+		(property "Link" ""
+			(at 77.47 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 77.47 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "20f9c41a-2b72-43a2-9d3d-dfe763712311")
 		)
@@ -3395,7 +3449,7 @@
 		(instances
 			(project "Grape32UnleasedExpansionV0"
 				(path "/fede4f70-0c6a-45b2-b834-d6b4fb2024b6/314d1b3d-dcf4-4fc0-ae56-7710ff8db3a1"
-					(reference "D3")
+					(reference "LED2")
 					(unit 1)
 				)
 			)
@@ -3411,7 +3465,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "13841a2d-dfe9-4766-9df5-32ecc5666ce8")
-		(property "Reference" "D1"
+		(property "Reference" "LED0"
 			(at 75.8825 35.56 0)
 			(effects
 				(font
@@ -3419,7 +3473,7 @@
 				)
 			)
 		)
-		(property "Value" "LED0"
+		(property "Value" "LED"
 			(at 75.8825 38.1 0)
 			(effects
 				(font
@@ -3463,6 +3517,24 @@
 				(hide yes)
 			)
 		)
+		(property "Link" ""
+			(at 77.47 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 77.47 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "0fbbe8b9-c13f-4dd8-a7db-37ecabf87952")
 		)
@@ -3472,7 +3544,7 @@
 		(instances
 			(project ""
 				(path "/fede4f70-0c6a-45b2-b834-d6b4fb2024b6/314d1b3d-dcf4-4fc0-ae56-7710ff8db3a1"
-					(reference "D1")
+					(reference "LED0")
 					(unit 1)
 				)
 			)
@@ -3525,6 +3597,24 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 163.83 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Link" "https://www.thegioiic.com/tu-gom-0805-100nf-0-1uf-50v"
+			(at 163.83 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
 			(at 163.83 135.89 0)
 			(effects
 				(font
@@ -3600,6 +3690,24 @@
 				(hide yes)
 			)
 		)
+		(property "Link" ""
+			(at 161.29 59.69 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 161.29 59.69 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "2c36b641-1f03-4ac0-b650-cf00eecf8e11")
 		)
@@ -3624,9 +3732,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "2deb6922-9eff-4499-932c-d38b53819c69")
-		(property "Reference" "SW1"
+		(property "Reference" "BUTTON1"
 			(at 129.54 126.9999 90)
 			(effects
 				(font
@@ -3635,7 +3742,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "GPIO SW_WK"
+		(property "Value" "BUTTON"
 			(at 129.54 129.5399 90)
 			(effects
 				(font
@@ -3671,6 +3778,23 @@
 				(hide yes)
 			)
 		)
+		(property "Link" ""
+			(at 125.73 128.27 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" "GPIO BTN_WK"
+			(at 134.366 132.334 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "36e39854-301f-4bad-8180-a7e80f55ed33")
 		)
@@ -3680,7 +3804,7 @@
 		(instances
 			(project ""
 				(path "/fede4f70-0c6a-45b2-b834-d6b4fb2024b6/314d1b3d-dcf4-4fc0-ae56-7710ff8db3a1"
-					(reference "SW1")
+					(reference "BUTTON1")
 					(unit 1)
 				)
 			)
@@ -3695,9 +3819,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "37f4541f-9e44-496f-b178-2a03a2ebad23")
-		(property "Reference" "SW3"
+		(property "Reference" "BUTTON3"
 			(at 224.79 128.2699 90)
 			(effects
 				(font
@@ -3706,7 +3829,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "GPIO SW2"
+		(property "Value" "BUTTON"
 			(at 224.79 130.8099 90)
 			(effects
 				(font
@@ -3742,6 +3865,23 @@
 				(hide yes)
 			)
 		)
+		(property "Link" ""
+			(at 220.98 129.54 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" "GPIO SW2"
+			(at 228.854 133.35 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f6d536f1-8631-4c45-8feb-ada558fa223d")
 		)
@@ -3751,7 +3891,7 @@
 		(instances
 			(project "Grape32UnleasedExpansionV0"
 				(path "/fede4f70-0c6a-45b2-b834-d6b4fb2024b6/314d1b3d-dcf4-4fc0-ae56-7710ff8db3a1"
-					(reference "SW3")
+					(reference "BUTTON3")
 					(unit 1)
 				)
 			)
@@ -3810,6 +3950,24 @@
 				(hide yes)
 			)
 		)
+		(property "Link" ""
+			(at 88.9 41.91 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 88.9 41.91 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "fa909eec-0416-4024-94de-8050f06e86a6")
 		)
@@ -3835,7 +3993,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4600a29f-e453-4e49-9ecf-6e548a40305d")
-		(property "Reference" "D2"
+		(property "Reference" "LED1"
 			(at 75.8825 46.99 0)
 			(effects
 				(font
@@ -3843,7 +4001,7 @@
 				)
 			)
 		)
-		(property "Value" "LED1"
+		(property "Value" "LED"
 			(at 75.8825 49.53 0)
 			(effects
 				(font
@@ -3887,6 +4045,24 @@
 				(hide yes)
 			)
 		)
+		(property "Link" ""
+			(at 77.47 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 77.47 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "f5682595-b31c-4bb3-bb33-5870b8d9b3f8")
 		)
@@ -3896,7 +4072,7 @@
 		(instances
 			(project "Grape32UnleasedExpansionV0"
 				(path "/fede4f70-0c6a-45b2-b834-d6b4fb2024b6/314d1b3d-dcf4-4fc0-ae56-7710ff8db3a1"
-					(reference "D2")
+					(reference "LED1")
 					(unit 1)
 				)
 			)
@@ -3948,6 +4124,24 @@
 		)
 		(property "Description" "Resistor, US symbol"
 			(at 88.9 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Link" ""
+			(at 88.9 66.04 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 88.9 66.04 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4025,6 +4219,24 @@
 				(hide yes)
 			)
 		)
+		(property "Link" "https://www.thegioiic.com/tu-gom-0805-100nf-0-1uf-50v"
+			(at 210.82 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 210.82 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "9e3c2fa4-5af9-45e7-b181-b87058028d0d")
 		)
@@ -4093,6 +4305,24 @@
 				(hide yes)
 			)
 		)
+		(property "Link" ""
+			(at 101.6 134.62 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 101.6 134.62 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "9d707018-d32a-439c-bd7b-06d979b2d743")
 		)
@@ -4153,6 +4383,24 @@
 			)
 		)
 		(property "Description" "RGB LED, anode/red/green/blue"
+			(at 149.86 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Link" ""
+			(at 149.86 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
 			(at 149.86 59.69 0)
 			(effects
 				(font
@@ -4229,6 +4477,24 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
+			(at 220.98 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Link" ""
+			(at 220.98 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
 			(at 220.98 118.11 0)
 			(effects
 				(font
@@ -4365,6 +4631,24 @@
 		)
 		(property "Description" "Resistor, US symbol"
 			(at 88.9 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Link" ""
+			(at 88.9 53.34 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 88.9 53.34 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4574,6 +4858,24 @@
 				(hide yes)
 			)
 		)
+		(property "Link" ""
+			(at 173.99 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 173.99 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "dc817cd4-e059-43da-976f-688a1087c756")
 		)
@@ -4636,6 +4938,24 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 114.3 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Link" "https://www.thegioiic.com/tu-gom-0805-100nf-0-1uf-50v"
+			(at 114.3 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
 			(at 114.3 129.54 0)
 			(effects
 				(font
@@ -4777,6 +5097,24 @@
 				(hide yes)
 			)
 		)
+		(property "Link" ""
+			(at 161.29 64.77 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 161.29 64.77 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "69e74c9d-a856-4875-8786-f91188e14177")
 		)
@@ -4868,9 +5206,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "94b02420-16d1-4bac-9282-db93dd38527f")
-		(property "Reference" "SW2"
+		(property "Reference" "BUTTON2"
 			(at 177.8 128.2699 90)
 			(effects
 				(font
@@ -4879,7 +5216,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "GPIO SW1"
+		(property "Value" "BUTTON"
 			(at 177.8 130.8099 90)
 			(effects
 				(font
@@ -4915,6 +5252,23 @@
 				(hide yes)
 			)
 		)
+		(property "Link" ""
+			(at 173.99 129.54 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" "GPIO SW1"
+			(at 182.372 133.35 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f1dcb50d-68f9-4ae5-9352-582f26af8a51")
 		)
@@ -4924,7 +5278,7 @@
 		(instances
 			(project "Grape32UnleasedExpansionV0"
 				(path "/fede4f70-0c6a-45b2-b834-d6b4fb2024b6/314d1b3d-dcf4-4fc0-ae56-7710ff8db3a1"
-					(reference "SW2")
+					(reference "BUTTON2")
 					(unit 1)
 				)
 			)
@@ -5117,6 +5471,24 @@
 				(hide yes)
 			)
 		)
+		(property "Link" ""
+			(at 91.44 143.51 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 91.44 143.51 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "9f713a87-93f8-48c7-99c9-29798e0f2068")
 		)
@@ -5253,6 +5625,24 @@
 				(hide yes)
 			)
 		)
+		(property "Link" ""
+			(at 125.73 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 125.73 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "85f07bad-79e7-4138-a027-edd206a94eaa")
 		)
@@ -5350,6 +5740,24 @@
 				(hide yes)
 			)
 		)
+		(property "Link" ""
+			(at 231.14 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 231.14 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "3"
 			(uuid "63bc1731-2718-4488-9610-adc69acbd75b")
 		)
@@ -5415,6 +5823,24 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
+			(at 224.79 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Link" ""
+			(at 224.79 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
 			(at 224.79 71.12 0)
 			(effects
 				(font
@@ -5493,6 +5919,24 @@
 				(hide yes)
 			)
 		)
+		(property "Link" "https://www.thegioiic.com/1209-buzzer-coi-chip-12x9mm-93db-xuyen-lo"
+			(at 236.22 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 236.22 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "097d28a0-3eed-409f-a7d1-0394c51ff5da")
 		)
@@ -5554,6 +5998,24 @@
 		)
 		(property "Description" "Resistor, US symbol"
 			(at 157.48 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Link" ""
+			(at 157.48 123.19 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 157.48 123.19 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5623,6 +6085,24 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
+			(at 114.3 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Link" ""
+			(at 114.3 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
 			(at 114.3 119.38 0)
 			(effects
 				(font
@@ -5830,6 +6310,24 @@
 				(hide yes)
 			)
 		)
+		(property "Link" ""
+			(at 161.29 52.07 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 161.29 52.07 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "43a62066-f920-4c12-b4e8-93891e70800d")
 		)
@@ -5898,6 +6396,24 @@
 				(hide yes)
 			)
 		)
+		(property "Link" ""
+			(at 88.9 78.74 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 88.9 78.74 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "e7100eef-692e-4ea6-963a-5c699570d2f0")
 		)
@@ -5959,6 +6475,24 @@
 		)
 		(property "Description" "Resistor, US symbol"
 			(at 219.71 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Link" ""
+			(at 219.71 60.96 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 219.71 60.96 90)
 			(effects
 				(font
 					(size 1.27 1.27)

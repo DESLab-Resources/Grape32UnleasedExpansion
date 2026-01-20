@@ -2438,6 +2438,24 @@
 				(hide yes)
 			)
 		)
+		(property "Link" "https://www.thegioiic.com/tu-gom-0805-100nf-0-1uf-50v"
+			(at 242.57 96.52 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 242.57 96.52 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "1adeb273-fab4-4c7c-b597-de13b0bb39a0")
 		)
@@ -2501,6 +2519,24 @@
 		)
 		(property "Description" "Two pin crystal"
 			(at 41.91 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Link" ""
+			(at 41.91 106.68 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 41.91 106.68 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2642,6 +2678,24 @@
 				(hide yes)
 			)
 		)
+		(property "Link" ""
+			(at 172.72 99.06 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 172.72 99.06 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "bf236a94-4685-4c02-a2a4-ec08c833c457")
 		)
@@ -2709,6 +2763,24 @@
 				(hide yes)
 			)
 		)
+		(property "Link" ""
+			(at 172.72 116.84 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 172.72 116.84 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "bbac2b98-407b-49f1-9ddd-45688c1f700a")
 		)
@@ -2731,7 +2803,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "7b1f8e4d-c91d-4213-9631-39ee405961e5")
 		(property "Reference" "BT1"
@@ -2771,6 +2843,24 @@
 			)
 		)
 		(property "Description" "Single-cell battery"
+			(at 110.49 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Link" "https://www.thegioiic.com/de-pin-cr1220-dan-smd"
+			(at 110.49 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
 			(at 110.49 105.41 0)
 			(effects
 				(font
@@ -2913,6 +3003,24 @@
 				(hide yes)
 			)
 		)
+		(property "Link" "https://www.thegioiic.com/tu-gom-0805-100nf-0-1uf-50v"
+			(at 60.96 87.63 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 60.96 87.63 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "404f3383-5a7b-4724-bd39-4160b1a257af")
 		)
@@ -2973,6 +3081,24 @@
 			)
 		)
 		(property "Description" "64 x 8, Serial, I2C Real-time clock, 4.5V to 5.5V VCC, 0°C to +70°C, DIP-8"
+			(at 73.66 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Link" ""
+			(at 73.66 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
 			(at 73.66 104.14 0)
 			(effects
 				(font
@@ -3067,6 +3193,24 @@
 				(hide yes)
 			)
 		)
+		(property "Link" ""
+			(at 172.72 109.22 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 172.72 109.22 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "2e70eceb-fb5b-4e6b-ba92-07a1355ea6c3")
 		)
@@ -3129,6 +3273,24 @@
 			)
 		)
 		(property "Description" ""
+			(at 180.34 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Link" ""
+			(at 180.34 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
 			(at 180.34 106.68 0)
 			(effects
 				(font

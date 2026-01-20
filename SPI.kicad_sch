@@ -2813,6 +2813,24 @@
 				(hide yes)
 			)
 		)
+		(property "Link" "https://www.thegioiic.com/tu-gom-0805-100nf-0-1uf-50v"
+			(at 139.7 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 139.7 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "a9a1bb35-9240-4582-b106-456ae2b50c97")
 		)
@@ -2835,7 +2853,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "0fac7c19-9b2d-42a4-9ac7-e1c67f76891f")
 		(property "Reference" "J9"
@@ -3004,6 +3022,24 @@
 				(hide yes)
 			)
 		)
+		(property "Link" ""
+			(at 99.06 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 99.06 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "4"
 			(uuid "0c79eb6e-50c4-4641-92de-509f2e622592")
 		)
@@ -3164,6 +3200,24 @@
 				(hide yes)
 			)
 		)
+		(property "Link" "https://www.thegioiic.com/tu-gom-0805-100nf-0-1uf-50v"
+			(at 231.14 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 231.14 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "22a379fa-d17b-4849-b5f2-9e96be709d5e")
 		)
@@ -3186,7 +3240,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "42b63ffc-3ca7-4be9-b40b-b6702f060c9a")
 		(property "Reference" "U6"
@@ -3224,6 +3278,24 @@
 			)
 		)
 		(property "Description" "12-Bit D/A Converters with SPI Interface"
+			(at 99.06 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Link" ""
+			(at 99.06 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
 			(at 99.06 129.54 0)
 			(effects
 				(font
@@ -3311,6 +3383,24 @@
 		)
 		(property "Description" "Resistor, US symbol"
 			(at 133.35 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Link" ""
+			(at 133.35 129.54 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 133.35 129.54 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3588,6 +3678,24 @@
 				(hide yes)
 			)
 		)
+		(property "Link" "https://www.thegioiic.com/tu-gom-0805-100nf-0-1uf-50v"
+			(at 52.07 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 52.07 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "8e1f059a-c119-40ad-a163-4e147a0c4ab2")
 		)
@@ -3790,6 +3898,24 @@
 				(hide yes)
 			)
 		)
+		(property "Link" ""
+			(at 203.2 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 203.2 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "3"
 			(uuid "17ea1b40-cea7-407b-8002-3301adbd8418")
 		)
@@ -3830,7 +3956,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "98dad871-26ae-4986-91df-7bf1407030ec")
 		(property "Reference" "J10"
@@ -3870,6 +3996,24 @@
 			)
 		)
 		(property "Description" "Audio Jack, 3 Poles (Stereo / TRS), Switched TR Poles (Normalling)"
+			(at 166.37 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Link" ""
+			(at 166.37 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
 			(at 166.37 129.54 0)
 			(effects
 				(font
@@ -4015,6 +4159,24 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 110.49 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Link" "https://www.thegioiic.com/tu-gom-0805-100nf-0-1uf-50v"
+			(at 110.49 118.11 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 110.49 118.11 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4216,6 +4378,24 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 144.78 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Link" "https://www.thegioiic.com/tu-gom-0805-1uf-50v"
+			(at 144.78 129.54 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 144.78 129.54 90)
 			(effects
 				(font
 					(size 1.27 1.27)

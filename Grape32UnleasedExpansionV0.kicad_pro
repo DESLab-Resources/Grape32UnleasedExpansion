@@ -592,6 +592,12 @@
           "show": true
         },
         {
+          "group_by": false,
+          "label": "Link",
+          "name": "Link",
+          "show": true
+        },
+        {
           "group_by": true,
           "label": "DNP",
           "name": "${DNP}",
@@ -728,6 +734,18 @@
           "label": "#",
           "name": "${ITEM_NUMBER}",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "FPins",
+          "name": "FPins",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Silk Label",
+          "name": "Silk Label",
+          "show": false
         }
       ],
       "filter_string": "",
@@ -735,7 +753,7 @@
       "include_excluded_from_bom": true,
       "name": "",
       "sort_asc": true,
-      "sort_field": "Reference"
+      "sort_field": "Link"
     },
     "connection_grid_size": 50.0,
     "drawing": {

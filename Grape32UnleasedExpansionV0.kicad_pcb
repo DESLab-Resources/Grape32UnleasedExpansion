@@ -119,15 +119,15 @@
 	(net 0 "")
 	(net 1 "Net-(BZ1--)")
 	(net 2 "5V")
-	(net 3 "Net-(C1-Pad2)")
+	(net 3 "Net-(BUTTON1-Pad1)")
 	(net 4 "Net-(C1-Pad1)")
-	(net 5 "Net-(C2-Pad2)")
+	(net 5 "Net-(BUTTON2-Pad2)")
 	(net 6 "GND")
-	(net 7 "Net-(C3-Pad2)")
-	(net 8 "Net-(D1-A)")
-	(net 9 "Net-(D2-A)")
-	(net 10 "Net-(D3-A)")
-	(net 11 "Net-(D4-A)")
+	(net 7 "Net-(BUTTON3-Pad2)")
+	(net 8 "Net-(LED0-A)")
+	(net 9 "Net-(LED1-A)")
+	(net 10 "Net-(LED2-A)")
+	(net 11 "Net-(LED3-A)")
 	(net 12 "Net-(D6-GK)")
 	(net 13 "3V3")
 	(net 14 "Net-(D6-BK)")
@@ -285,6 +285,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Link" "https://www.thegioiic.com/tu-gom-0805-100nf-0-1uf-50v"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fd768a80-10ba-4adb-a6db-f00e8e394f1d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7f73f749-c2bb-412d-b513-d257f76d1ff8")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -488,6 +514,32 @@
 				)
 			)
 		)
+		(property "Link" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5de99e35-c976-4077-bf59-a6ff66623d44")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "414ac422-7d6d-41cf-9386-2e377002c36d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/cd82bbbf-5b17-4a42-93af-53c7de8fcf86/c63640ff-6de6-456f-ae60-e8cf59a98e64")
 		(sheetname "/LCD and 7 Seg/")
@@ -687,6 +739,32 @@
 				)
 			)
 		)
+		(property "Link" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "508dbe21-ae82-4316-9544-c1845f9e98a2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "98cb9127-5e6b-4c48-a8c4-0ba9f68dc252")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/314d1b3d-dcf4-4fc0-ae56-7710ff8db3a1/d7f03146-4888-4efc-8e75-f0fed2dbead1")
 		(sheetname "/GPIO/")
@@ -808,7 +886,7 @@
 			(size 1.025 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.243902)
-			(net 11 "Net-(D4-A)")
+			(net 11 "Net-(LED3-A)")
 			(pintype "passive")
 			(uuid "cbbd9034-2173-41ed-aa81-b24cd3c1c4ea")
 		)
@@ -882,6 +960,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b1e8edb0-b7a0-4e71-a9da-c6bff8203eba")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "28b726b3-4183-408c-b229-2d57054f2989")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -1081,6 +1185,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "26e70702-c4ee-4ec4-a7d8-c0851d212e01")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e13ebfec-d912-4dd7-bec7-64d2ec2f27e2")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -1924,6 +2054,32 @@
 				)
 			)
 		)
+		(property "Link" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4a4f4426-95f6-4f8e-9cb6-cf70533f62b6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b088c0cc-b9bf-42bc-a14e-b5bbc2a8b629")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/cd82bbbf-5b17-4a42-93af-53c7de8fcf86/b7262586-a8da-4e9e-9ecb-0a590abcfaf3")
 		(sheetname "/LCD and 7 Seg/")
 		(sheetfile "LCD7Seg.kicad_sch")
@@ -2362,6 +2518,32 @@
 				)
 			)
 		)
+		(property "Link" "https://www.thegioiic.com/tu-gom-0805-100nf-0-1uf-50v"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "90e0263b-e4f5-4571-b259-08c809303268")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "37698259-5f63-4ecc-b8b7-8a692f7d70e8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/07dd04a9-bb54-495b-8815-96f14cab8c88/e1b9f84e-53c4-4db7-aded-db8dd49b3c82")
 		(sheetname "/SPI/")
@@ -2561,6 +2743,32 @@
 				)
 			)
 		)
+		(property "Link" "https://www.thegioiic.com/tu-gom-0805-100nf-0-1uf-50v"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "80519edf-c0d3-455b-8b88-36fb6d296deb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9e4e086a-0aa2-416f-b365-3a9475e469e9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/314d1b3d-dcf4-4fc0-ae56-7710ff8db3a1/840f1d4e-9434-4d9b-bf9a-0ccbc7b17d2c")
 		(sheetname "/GPIO/")
@@ -2691,7 +2899,7 @@
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 3 "Net-(C1-Pad2)")
+			(net 3 "Net-(BUTTON1-Pad1)")
 			(pintype "passive")
 			(uuid "cde238b7-8c67-46e8-bb78-b648a82ce7f2")
 		)
@@ -2756,6 +2964,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "47ab6ab8-31df-4338-8d9c-7d52b41666b3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4dc33351-17cc-4fc2-8860-953553fe4d7a")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -2968,6 +3202,32 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "02262184-034d-40c4-a58a-f98af43ae702")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "369d30fa-c588-4888-9412-a321ab06780d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "92731c4c-fa8f-4dbd-a693-961a4839eecf")
 			(effects
 				(font
 					(size 1 1)
@@ -3646,6 +3906,32 @@
 				)
 			)
 		)
+		(property "Link" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "23e56ae6-8b93-4a8c-a128-bc520a3d41c3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3ac372b2-b293-45da-a5d5-9cf0f47411f3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_2x??_*")
 		(path "/d8ffab97-96db-437b-adda-031e12d68d49")
 		(sheetname "/")
@@ -4315,6 +4601,32 @@
 				)
 			)
 		)
+		(property "Link" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f09ab679-bbe6-4e27-88fe-3d1ba4f9c884")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "40fb3fa2-2b77-4bb2-a748-8a637042b492")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/314d1b3d-dcf4-4fc0-ae56-7710ff8db3a1/21d5d4fc-c228-4d76-9b58-b8a2a95200f0")
 		(sheetname "/GPIO/")
@@ -4510,6 +4822,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Link" "https://www.thegioiic.com/tu-gom-0805-100nf-0-1uf-50v"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "727e5fe1-dde0-4393-acdf-9ade37a2f749")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3f8e354f-3696-4dd4-b884-91b962c3c3a0")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -4713,6 +5051,32 @@
 				)
 			)
 		)
+		(property "Link" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eae5bcd9-bab5-46bc-814e-2b3c6f201eab")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dc4fdbfe-5b78-46aa-bab6-355d831324e1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/cd82bbbf-5b17-4a42-93af-53c7de8fcf86/96d87dc1-f8da-486e-a074-6673b2381f72")
 		(sheetname "/LCD and 7 Seg/")
@@ -4908,6 +5272,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "79330ce6-3a47-405f-bb30-e5b2cbcaf14f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4356870b-bd0d-4246-b70e-31f09d43b856")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -5267,10 +5657,36 @@
 				)
 			)
 		)
+		(property "Link" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "034fec47-6665-49c7-8e63-9b64700e62e8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "042638ab-da36-4953-a44a-10f27f584804")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/07dd04a9-bb54-495b-8815-96f14cab8c88/0fac7c19-9b2d-42a4-9ac7-e1c67f76891f")
 		(sheetname "/SPI/")
 		(sheetfile "SPI.kicad_sch")
-		(attr smd)
+		(attr smd dnp)
 		(fp_line
 			(start 7.425 4.27)
 			(end 7.425 7.25)
@@ -5721,7 +6137,7 @@
 		(at 106.8 156.73 180)
 		(descr "Tactile switch, SPST, 6.0x3.5 mm, H2.5 mm, straight, NO, gull wing leads: https://www.ckswitches.com/media/2779/pts636.pdf")
 		(tags "switch tactile SPST 1P1T straight NO SMTR C&K")
-		(property "Reference" "SW3"
+		(property "Reference" "BUTTON3"
 			(at 0 -3 180)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -5734,10 +6150,11 @@
 				)
 			)
 		)
-		(property "Value" "GPIO SW2"
+		(property "Value" "BUTTON"
 			(at -2.05 3.398 0)
 			(unlocked yes)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "f05ddcd3-8e6a-4f38-93f5-83dfddc374ca")
 			(effects
 				(font
@@ -5770,6 +6187,32 @@
 				(font
 					(size 1.27 1.27)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d140f01f-a673-4ad5-8469-b690cb4c052e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" "GPIO SW2"
+			(at 0 2.817 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "ccd207b2-58d9-4a0b-9e14-1d5bfd907eb4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.2)
+					(bold yes)
 				)
 			)
 		)
@@ -6004,7 +6447,7 @@
 			(at 3.875 0 180)
 			(size 1.25 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net 7 "Net-(C3-Pad2)")
+			(net 7 "Net-(BUTTON3-Pad2)")
 			(pinfunction "2")
 			(pintype "passive")
 			(uuid "68c43916-4503-4ee1-bd7d-bc90ca091855")
@@ -6071,6 +6514,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "99783e4c-9526-4e4b-aab0-d6b9999b73a9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "301d65ce-c05f-47e8-a721-738993e78b0d")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -6498,6 +6967,32 @@
 				)
 			)
 		)
+		(property "Link" "https://www.thegioiic.com/tu-gom-0805-100nf-0-1uf-50v"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "55570f0b-7be4-4879-bcc8-f68088cfc8c8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fda4b44c-161e-449c-a419-3f4f7f428ce1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/314d1b3d-dcf4-4fc0-ae56-7710ff8db3a1/4ce0d0f2-c6ee-4de7-98ee-e672d3ee0634")
 		(sheetname "/GPIO/")
@@ -6628,7 +7123,7 @@
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 7 "Net-(C3-Pad2)")
+			(net 7 "Net-(BUTTON3-Pad2)")
 			(pintype "passive")
 			(uuid "f8df729f-7af5-47be-b254-3f833a8561d7")
 		)
@@ -6693,6 +7188,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3072a303-7ce9-4fed-901c-e78677b58dbb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5be8615d-7372-48d6-a327-9ff328bd9078")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -6896,6 +7417,32 @@
 				)
 			)
 		)
+		(property "Link" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8b673e2a-6c8c-470b-9ec5-3ef3dc260a7d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "af0e7c4e-f1a9-44a2-a1bb-4df3e1b43416")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/314d1b3d-dcf4-4fc0-ae56-7710ff8db3a1/8221e85e-d193-416e-9c8e-05d507e7cd90")
 		(sheetname "/GPIO/")
@@ -7017,7 +7564,7 @@
 			(size 1.025 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.243902)
-			(net 5 "Net-(C2-Pad2)")
+			(net 5 "Net-(BUTTON2-Pad2)")
 			(pintype "passive")
 			(uuid "26aed74a-0435-4c1a-b18b-30090296cb98")
 		)
@@ -7095,11 +7642,37 @@
 				)
 			)
 		)
+		(property "Link" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9f244a29-bf2f-4119-9354-21147f3e7482")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2fc3dbbd-899c-4f89-8082-d578ac159ada")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "DIP*W7.62mm* MSOP*3x3mm*P0.65mm* SOIC*3.9x4.9mm*P1.27mm*")
 		(path "/07dd04a9-bb54-495b-8815-96f14cab8c88/42b63ffc-3ca7-4be9-b40b-b6702f060c9a")
 		(sheetname "/SPI/")
 		(sheetfile "SPI.kicad_sch")
-		(attr smd)
+		(attr smd dnp)
 		(fp_line
 			(start -1.95 -2.525)
 			(end 1.95 -2.525)
@@ -7364,6 +7937,32 @@
 				)
 			)
 		)
+		(property "Link" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4be6a17e-7f93-4d0f-bf15-bee7a5ccc9b1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dbae8142-85ac-4383-aafb-a75aa92c7734")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/cd82bbbf-5b17-4a42-93af-53c7de8fcf86/fe78dd93-b062-4ce3-8958-d7aa255e2315")
 		(sheetname "/LCD and 7 Seg/")
@@ -7563,6 +8162,32 @@
 				)
 			)
 		)
+		(property "Link" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4e73042f-bc2e-4979-af0d-7629cc1979d3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "921ea979-46b8-4448-9ca2-025ca0b11c99")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/cd82bbbf-5b17-4a42-93af-53c7de8fcf86/ede2a1b7-0a1e-4ccb-b586-1b8ed3034373")
 		(sheetname "/LCD and 7 Seg/")
@@ -7716,11 +8341,10 @@
 		(at 114.6525 131.4)
 		(descr "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
 		(tags "LED")
-		(property "Reference" "D2"
-			(at 0.13 -1.62 0)
+		(property "Reference" "LED1"
+			(at -3.8945 0.005 0)
 			(layer "F.SilkS")
-			(hide yes)
-			(uuid "09461faa-cf6b-4c82-87c7-301abfb6dd85")
+			(uuid "a5d81c4f-8671-42c6-9a47-bd3585200b58")
 			(effects
 				(font
 					(size 1 1)
@@ -7728,10 +8352,11 @@
 				)
 			)
 		)
-		(property "Value" "LED1"
+		(property "Value" "LED"
 			(at -4.2475 0.132 0)
 			(layer "F.SilkS")
-			(uuid "28d81576-89be-4b42-91b5-be83f025dccf")
+			(hide yes)
+			(uuid "4881b765-4139-4e26-ae41-23a1a0607f15")
 			(effects
 				(font
 					(size 1 1)
@@ -7743,7 +8368,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "08718e43-8156-497c-a1bb-45f3d9a5b73a")
+			(uuid "d98996f5-e842-4ff4-a8e0-8671eefdaa9f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7755,7 +8380,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "37246f9a-0886-4cfd-8254-44dbe31216f6")
+			(uuid "5009cb0b-048a-4a3b-976c-484adc930be3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7769,6 +8394,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a52da8d3-b685-4694-b299-d302e1ae1723")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cdc5d844-6b4c-45db-97db-b347df0476a8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "be449638-8b9e-4404-bfbf-81e6e3c3ea38")
 			(effects
 				(font
 					(size 1 1)
@@ -7927,7 +8578,7 @@
 			(size 0.975 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 9 "Net-(D2-A)")
+			(net 9 "Net-(LED1-A)")
 			(pinfunction "A")
 			(pintype "passive")
 			(uuid "87b7293a-ca1d-4414-b38f-e5ea6124d404")
@@ -7993,6 +8644,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "291c9dd8-4812-4986-b092-2cc5d97265ed")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3731cf72-396a-4199-9a3d-50e8d4eeb1f1")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -8150,7 +8827,7 @@
 		(at 92.874 156.85)
 		(descr "Tactile switch, SPST, 6.0x3.5 mm, H2.5 mm, straight, NO, gull wing leads: https://www.ckswitches.com/media/2779/pts636.pdf")
 		(tags "switch tactile SPST 1P1T straight NO SMTR C&K")
-		(property "Reference" "SW2"
+		(property "Reference" "BUTTON2"
 			(at 0 -3 0)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -8163,10 +8840,11 @@
 				)
 			)
 		)
-		(property "Value" "GPIO SW1"
+		(property "Value" "BUTTON"
 			(at 0 -3.233 0)
 			(unlocked yes)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "572da2a8-0b24-4671-b21f-2a3279036adf")
 			(effects
 				(font
@@ -8199,6 +8877,32 @@
 				(font
 					(size 1.27 1.27)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9c0d74b8-1d87-4e20-ad32-38e5b02ec5d4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" "GPIO SW1"
+			(at -0.011 -2.961 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "68573f06-4f0a-4448-a898-4bb4579b2394")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.2)
+					(bold yes)
 				)
 			)
 		)
@@ -8433,7 +9137,7 @@
 			(at 3.875 0)
 			(size 1.25 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net 5 "Net-(C2-Pad2)")
+			(net 5 "Net-(BUTTON2-Pad2)")
 			(pinfunction "2")
 			(pintype "passive")
 			(uuid "cc2e6b6b-cf26-40cc-b0b4-cc830d95089f")
@@ -8499,6 +9203,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b6922f06-b6b8-499a-8d0e-7a1d694b4e07")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "49c6e7b0-926d-4f1f-a0e9-b1635f9417e3")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -8699,6 +9429,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "225508fd-4328-4e23-af5b-9c90fa5648eb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cc388267-b730-4016-8406-5c364984c079")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -8923,6 +9679,32 @@
 				)
 			)
 		)
+		(property "Link" "https://www.thegioiic.com/1209-buzzer-coi-chip-12x9mm-93db-xuyen-lo"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7495f32b-b47d-4ed4-af39-6a1f80e3209f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "38e50b33-51ca-4df7-aa73-e78c0a42404c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "*Buzzer*")
 		(path "/314d1b3d-dcf4-4fc0-ae56-7710ff8db3a1/b47796ba-e45a-4595-82a2-1ee79095afb1")
 		(sheetname "/GPIO/")
@@ -9089,6 +9871,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b81271e7-95b9-4773-8177-4362719a1e72")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1d106d1a-1103-43c4-831a-e323897fafb5")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -9438,6 +10246,32 @@
 				)
 			)
 		)
+		(property "Link" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2690b3dd-efae-4d8f-b35e-6d795072248f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1c49deb2-2067-4380-8fc8-b7110a403a4e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/314d1b3d-dcf4-4fc0-ae56-7710ff8db3a1/b73a9f33-c141-4ea6-941a-c6c997d9f649")
 		(sheetname "/GPIO/")
@@ -9559,7 +10393,7 @@
 			(size 1.025 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.243902)
-			(net 5 "Net-(C2-Pad2)")
+			(net 5 "Net-(BUTTON2-Pad2)")
 			(pintype "passive")
 			(uuid "d8ba8ad2-fa34-4d38-86e6-d23004a4672d")
 		)
@@ -9633,6 +10467,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a1c4c50d-a154-4734-b48b-ccd23cddd9a4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6253e235-2493-4819-8707-2a0d5b7cf01d")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -9873,6 +10733,32 @@
 				)
 			)
 		)
+		(property "Link" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "432556e7-3ce8-4095-ae41-510a6878ea97")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6700627f-db50-480c-a2d1-83ffa7185784")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/314d1b3d-dcf4-4fc0-ae56-7710ff8db3a1/aeae56c8-ae17-40a0-bd95-8f9e503b65d1")
 		(sheetname "/GPIO/")
 		(sheetfile "gpio_led.kicad_sch")
@@ -10021,6 +10907,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d28310e8-dd36-4a17-9a8e-b0c6932869e0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5cfb2260-3855-44a4-8581-7d57d3f82e06")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -10224,6 +11136,32 @@
 				)
 			)
 		)
+		(property "Link" "https://www.thegioiic.com/tu-gom-0805-100nf-0-1uf-50v"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0e825f97-de38-4949-8ba6-f9baf9ef251d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a7045073-7679-4e0f-954c-b5a30ed8b51d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/7697f8e3-48dd-4748-9cc7-06c00a117d90/a39caa72-d152-4516-94f3-e6e0001c76c9")
 		(sheetname "/I2C/")
@@ -10377,7 +11315,7 @@
 		(at 80.25 156.81 180)
 		(descr "Tactile switch, SPST, 6.0x3.5 mm, H2.5 mm, straight, NO, gull wing leads: https://www.ckswitches.com/media/2779/pts636.pdf")
 		(tags "switch tactile SPST 1P1T straight NO SMTR C&K")
-		(property "Reference" "SW1"
+		(property "Reference" "BUTTON1"
 			(at 0 -3 180)
 			(unlocked yes)
 			(layer "User.4")
@@ -10390,10 +11328,11 @@
 				)
 			)
 		)
-		(property "Value" "GPIO SW_WK"
+		(property "Value" "BUTTON"
 			(at 0.024 3.478 0)
 			(unlocked yes)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "5fe45742-697d-49d6-ae02-dbe6d87b7ac1")
 			(effects
 				(font
@@ -10426,6 +11365,32 @@
 				(font
 					(size 1.27 1.27)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3779ed06-5d9e-4c53-bc34-0e90d48ccaa0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" "GPIO BTN_WK"
+			(at -0.163 3.003 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "283371f2-d38a-461e-afd9-09d5173b70d5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.2)
+					(bold yes)
 				)
 			)
 		)
@@ -10651,7 +11616,7 @@
 			(at -3.875 0 180)
 			(size 1.25 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net 3 "Net-(C1-Pad2)")
+			(net 3 "Net-(BUTTON1-Pad1)")
 			(pinfunction "1")
 			(pintype "passive")
 			(uuid "bb88c72a-7eae-451b-a26f-ee537b575941")
@@ -10730,6 +11695,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "edc1d9bf-b221-4443-94eb-866bfd5dfa4e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7d36c453-9bd2-4ad8-ab46-5e82ca809d17")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -10956,11 +11947,37 @@
 				)
 			)
 		)
+		(property "Link" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7cb9e9d2-7187-469f-8bcf-a9a36cff9596")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c45bf710-da99-47c6-b6a8-63a4785a0cd2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Jack*")
 		(path "/07dd04a9-bb54-495b-8815-96f14cab8c88/98dad871-26ae-4986-91df-7bf1407030ec")
 		(sheetname "/SPI/")
 		(sheetfile "SPI.kicad_sch")
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files dnp)
 		(fp_line
 			(start 6 -7.7)
 			(end 6 3.3)
@@ -11494,6 +12511,32 @@
 				)
 			)
 		)
+		(property "Link" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "83c7bdd5-a683-4e9e-ade6-d16472c2b350")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4427704c-7a45-4376-958a-2cda2f659c0b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/314d1b3d-dcf4-4fc0-ae56-7710ff8db3a1/63a46d82-a585-4069-87ca-395ed380ebdc")
 		(sheetname "/GPIO/")
@@ -11615,7 +12658,7 @@
 			(size 1.025 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.243902)
-			(net 7 "Net-(C3-Pad2)")
+			(net 7 "Net-(BUTTON3-Pad2)")
 			(pintype "passive")
 			(uuid "5c9e37ae-9c83-475c-9560-0ff6763280d9")
 		)
@@ -11689,6 +12732,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2dd75161-2e56-4946-a41b-67924abf8c1c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c94dbbf5-75a5-4e8b-b2f9-e431a6f90c59")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -11892,6 +12961,32 @@
 				)
 			)
 		)
+		(property "Link" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3acb622e-c31c-42e7-9073-c9c6a8c8500a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f8cf4c44-449e-41cc-856a-5d0cabb33d02")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/cd82bbbf-5b17-4a42-93af-53c7de8fcf86/3ab8582d-093a-439f-8a00-48420c2faad9")
 		(sheetname "/LCD and 7 Seg/")
@@ -12091,6 +13186,32 @@
 				)
 			)
 		)
+		(property "Link" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d5d74d32-e1f4-41bb-bc66-f040486524d6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "51815c5b-f5f5-409b-8590-f34178a1ff99")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/314d1b3d-dcf4-4fc0-ae56-7710ff8db3a1/a690fb92-9315-4a82-b225-88dd5d466747")
 		(sheetname "/GPIO/")
@@ -12221,7 +13342,7 @@
 			(size 1.025 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.243902)
-			(net 3 "Net-(C1-Pad2)")
+			(net 3 "Net-(BUTTON1-Pad1)")
 			(pintype "passive")
 			(uuid "e9d9b7ce-c10a-425c-99f8-1fc9aa6a4cb5")
 		)
@@ -12286,6 +13407,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Link" "https://www.thegioiic.com/tu-gom-0805-100nf-0-1uf-50v"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "508bfe98-5761-4311-9184-676ea6cf4530")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "234cc07a-3bac-4c83-856a-9bbbf8294223")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -12443,10 +13590,9 @@
 		(at 114.6425 133.76)
 		(descr "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
 		(tags "LED")
-		(property "Reference" "D1"
-			(at 0 -1.65 0)
+		(property "Reference" "LED0"
+			(at -3.8845 0 0)
 			(layer "F.SilkS")
-			(hide yes)
 			(uuid "45e2033d-a048-4613-ba33-1734ccb198b1")
 			(effects
 				(font
@@ -12455,9 +13601,10 @@
 				)
 			)
 		)
-		(property "Value" "LED0"
+		(property "Value" "LED"
 			(at -4.1675 0.062 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "0905073f-45a6-48e7-a292-cc7b95ff8166")
 			(effects
 				(font
@@ -12496,6 +13643,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "42928d8e-dc28-4f1b-9945-cf022943cda5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "40743d4a-362b-414f-841b-26a581b3b167")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c8487b45-8a3c-4feb-baab-f6c45e7a1c75")
 			(effects
 				(font
 					(size 1 1)
@@ -12654,7 +13827,7 @@
 			(size 0.975 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 8 "Net-(D1-A)")
+			(net 8 "Net-(LED0-A)")
 			(pinfunction "A")
 			(pintype "passive")
 			(uuid "18a32d19-6c7c-4824-bcd3-18df66df3047")
@@ -12724,6 +13897,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9c0d504a-6784-42a1-832f-ed2d2ff95402")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f0b2bc3e-6866-4979-911d-d8c82e96c0e6")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -13092,6 +14291,32 @@
 				)
 			)
 		)
+		(property "Link" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cd09f9f2-0062-429a-8adb-6e57b6f835f9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "929f936f-1694-47c2-950b-5beaff3292b2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "SW*DPDT*")
 		(path "/cd82bbbf-5b17-4a42-93af-53c7de8fcf86/8be91cd5-3b26-40ff-989b-5dbb286738ed")
 		(sheetname "/LCD and 7 Seg/")
@@ -13367,6 +14592,32 @@
 				)
 			)
 		)
+		(property "Link" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "767521dc-b4f1-440a-bb13-3167cee41f9c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5f72ba45-1f1a-4c66-acc7-38c19d64a331")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/7697f8e3-48dd-4748-9cc7-06c00a117d90/77a9ca31-b622-4d25-a386-0da376c8eb44")
 		(sheetname "/I2C/")
@@ -13566,6 +14817,32 @@
 				)
 			)
 		)
+		(property "Link" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b827a649-349b-4852-8ac1-fae21a6d3c0e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "09c4f5af-7bcd-4509-85ca-8e7c504d524b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/314d1b3d-dcf4-4fc0-ae56-7710ff8db3a1/395facaf-a890-4b24-a7d8-e685e45ac8d7")
 		(sheetname "/GPIO/")
@@ -13687,7 +14964,7 @@
 			(size 1.025 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.243902)
-			(net 8 "Net-(D1-A)")
+			(net 8 "Net-(LED0-A)")
 			(pintype "passive")
 			(uuid "13d03b90-e564-45c1-b1d8-fedab71af680")
 		)
@@ -13761,6 +15038,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "13c737ff-d60e-4728-b609-4da4404aa227")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c7993574-bd30-41fa-a3d1-d455d023b6e8")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -13960,6 +15263,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a378387c-3ef4-43cc-9b0c-6003d48c165f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d0be1266-16b3-406e-b289-4c8579bcb4f8")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -14197,6 +15526,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b2c56b22-df46-49f5-a81b-ab0e4a679ff7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5f6d9a2e-28ba-4ad8-a14e-f21b78c397fe")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "49993681-aaab-4165-8a35-334894cced1b")
 			(effects
 				(font
 					(size 1 1)
@@ -14642,6 +15997,32 @@
 				)
 			)
 		)
+		(property "Link" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e564b0c8-67e8-47e5-97a0-270d4c16d9f9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e8c4309a-9d03-4c1b-9623-92b49cd8dd25")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/cd82bbbf-5b17-4a42-93af-53c7de8fcf86/6f97be5b-dbe9-43eb-aa37-f441c3697518")
 		(sheetname "/LCD and 7 Seg/")
@@ -14837,6 +16218,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "033b97f3-cb8d-4715-a4cd-df1de89dd81a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f7c712d1-e991-4977-965e-bfe2eeb5aeef")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -15040,6 +16447,32 @@
 				)
 			)
 		)
+		(property "Link" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b6b89e59-35e6-4748-aca8-2d4639011c9c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0861b6f9-330a-4c50-842f-cf2d99f80474")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/314d1b3d-dcf4-4fc0-ae56-7710ff8db3a1/7b752281-9fa2-4bb5-af7b-c8d3947f145a")
 		(sheetname "/GPIO/")
@@ -15161,7 +16594,7 @@
 			(size 1.025 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.243902)
-			(net 9 "Net-(D2-A)")
+			(net 9 "Net-(LED1-A)")
 			(pintype "passive")
 			(uuid "e63fd17f-3ce8-4ec7-8f3f-1f929602430b")
 		)
@@ -15236,6 +16669,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8a75cc57-fd59-4ae4-8f4e-de8d4f88d80a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6711d5aa-3372-4f1c-8e36-c532f9ccdc6d")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -15585,6 +17044,32 @@
 				)
 			)
 		)
+		(property "Link" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "db8a686c-fc93-46d8-aaee-60a8e5ff4a36")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "12bc6849-74f5-4d8f-bb8c-2120d2df4aaf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "*LDR* R?LDR*")
 		(path "/58526d1e-cb50-4c4c-98b0-b98655f1993b/319ba287-d703-4f5e-8296-d1938e0f5b9f")
 		(sheetname "/Analog Sensor/")
@@ -15813,20 +17298,22 @@
 		(descr "Potentiometer, vertical, Trimmer, RM-065 https://components101.com/sites/default/files/component_datasheet/Preset%20Potentiometer%20%28Trimpot%29.pdf")
 		(tags "Potentiometer Trimmer RM-065")
 		(property "Reference" "RV2"
-			(at 2.6 -2.5 0)
-			(layer "User.4")
+			(at -2.014 2.195 90)
+			(layer "F.SilkS")
 			(hide yes)
 			(uuid "fac13217-395d-4df5-96ac-7311692f4343")
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
+					(bold yes)
 				)
 			)
 		)
 		(property "Value" "VAR RES"
 			(at -2.345 1.836 270)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "706f0cbc-7d75-4c2b-bd8c-5a27652783cd")
 			(effects
 				(font
@@ -15872,6 +17359,32 @@
 				(font
 					(size 1 1)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1a6e6537-4095-4703-b447-7cad0800e1ed")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" "VAR RES"
+			(at -2.107 2.232 90)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "41e40413-d45a-4c17-a429-42a598cd7e5a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.2)
+					(bold yes)
 				)
 			)
 		)
@@ -16290,19 +17803,21 @@
 		(tags "Potentiometer Trimmer RM-065")
 		(property "Reference" "RV1"
 			(at 2.6 -2.5 0)
-			(layer "User.4")
+			(layer "F.SilkS")
 			(hide yes)
 			(uuid "3ded3f7e-0542-455f-9d4a-e593b423835a")
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
+					(bold yes)
 				)
 			)
 		)
-		(property "Value" "LCD CONTRAST"
+		(property "Value" "VAR RES"
 			(at 2.712 -3.13 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "d7358ff4-9ced-4569-a0a2-94a8a8df4779")
 			(effects
 				(font
@@ -16335,6 +17850,32 @@
 				(font
 					(size 1.27 1.27)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "86285f3d-b0f0-4c60-bffe-1117ca8545b8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" "LCD CONSTRAST"
+			(at 1.784 -2.598 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "089b7230-118d-48bf-abfa-a4b12f350449")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.2)
+					(bold yes)
 				)
 			)
 		)
@@ -16751,10 +18292,9 @@
 		(at 114.6525 126.76)
 		(descr "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
 		(tags "LED")
-		(property "Reference" "D4"
-			(at -0.0925 -1.69 0)
+		(property "Reference" "LED3"
+			(at -3.9605 0.034 0)
 			(layer "F.SilkS")
-			(hide yes)
 			(uuid "11702575-e65e-4906-82f8-67801d8a3552")
 			(effects
 				(font
@@ -16763,9 +18303,10 @@
 				)
 			)
 		)
-		(property "Value" "LED3"
+		(property "Value" "LED"
 			(at -4.1875 0.202 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "711884a9-1e59-4d1c-934c-fd6395941b02")
 			(effects
 				(font
@@ -16804,6 +18345,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7c42dabe-3b8f-4cdc-a38e-108dc975fd9d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5f2d5aa2-060b-4e47-9a39-d8fd1a81d2b9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "50f9775f-4330-4299-99ee-3ca60d4cc107")
 			(effects
 				(font
 					(size 1 1)
@@ -16962,7 +18529,7 @@
 			(size 0.975 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 11 "Net-(D4-A)")
+			(net 11 "Net-(LED3-A)")
 			(pinfunction "A")
 			(pintype "passive")
 			(uuid "95598c67-a34c-4d69-8ed9-501eb6c8690b")
@@ -17028,6 +18595,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "87ff8fde-c437-4ac6-b25b-7dc80c575ad0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3d16f689-9f52-4bc5-a298-9eed3222d665")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -17231,6 +18824,32 @@
 				)
 			)
 		)
+		(property "Link" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5077771b-5932-4214-95df-f9458a170042")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dd64ffdd-95cb-4bd8-a8f8-00a54117523e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/cd82bbbf-5b17-4a42-93af-53c7de8fcf86/34fa538e-57f9-4159-a96c-f91eb816caf0")
 		(sheetname "/LCD and 7 Seg/")
@@ -17430,6 +19049,32 @@
 				)
 			)
 		)
+		(property "Link" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2430ce23-dbdf-4936-af62-4c802753b7e0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b7a7417c-770f-455d-9674-fd48396ec377")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/314d1b3d-dcf4-4fc0-ae56-7710ff8db3a1/057e2be5-924d-4ece-9d19-6dfc94126c5d")
 		(sheetname "/GPIO/")
@@ -17551,7 +19196,7 @@
 			(size 1.025 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.243902)
-			(net 7 "Net-(C3-Pad2)")
+			(net 7 "Net-(BUTTON3-Pad2)")
 			(pintype "passive")
 			(uuid "4ab70133-7029-438e-98cc-e620c0ebae1d")
 		)
@@ -17625,6 +19270,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6a2c5b52-3726-4df2-9e63-fd54c744baf7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "18c93956-50b0-4bc7-bd36-badc2fd8c6b4")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -17828,6 +19499,32 @@
 				)
 			)
 		)
+		(property "Link" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "caf3890d-25fb-41fc-b800-b45f91ed48d2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0df53bbb-bed1-4bc3-82ed-590c5e6b06f4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/cd82bbbf-5b17-4a42-93af-53c7de8fcf86/5f3ff885-8bdb-4c51-aeaa-46869372e603")
 		(sheetname "/LCD and 7 Seg/")
@@ -18027,6 +19724,32 @@
 				)
 			)
 		)
+		(property "Link" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "134c33e6-5db7-480c-89e7-22ce13538873")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "51465a9a-76b6-4779-aaf2-e4e8d3d1229b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/314d1b3d-dcf4-4fc0-ae56-7710ff8db3a1/5435440a-954a-4a8d-8de3-6a53494e7035")
 		(sheetname "/GPIO/")
@@ -18148,7 +19871,7 @@
 			(size 1.025 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.243902)
-			(net 3 "Net-(C1-Pad2)")
+			(net 3 "Net-(BUTTON1-Pad1)")
 			(pintype "passive")
 			(uuid "107ad929-5e16-4d77-bcbe-f756de461c1c")
 		)
@@ -18222,6 +19945,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Link" "https://www.thegioiic.com/tu-gom-0805-1uf-50v"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6bfa3f7d-5cfa-4b75-badc-296cc6a48643")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "69a6d7aa-e9da-44ae-b6c6-4974b636c4bc")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -18421,6 +20170,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b12613e7-5646-4f52-834f-4af35ff60be9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3d2813f7-4915-404b-af41-7d38e705745a")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -18658,6 +20433,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f9de7b17-b0fb-4d37-9046-0775f49536de")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ea2a9ccb-dacb-41f9-9e85-afd27ac281a6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "58b4ba93-8127-45ef-ac76-2312a808e4a5")
 			(effects
 				(font
 					(size 1 1)
@@ -19103,6 +20904,32 @@
 				)
 			)
 		)
+		(property "Link" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "068150df-5391-4962-b620-7278c7febca0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5d150f1b-6d0c-42ca-bd1d-6af016262ad7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/cd82bbbf-5b17-4a42-93af-53c7de8fcf86/bfd102d7-97e9-4abd-b713-dba8631c0983")
 		(sheetname "/LCD and 7 Seg/")
@@ -19298,6 +21125,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2cb65e99-1e0a-4bb4-a4a7-d4f6606cd429")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "41e64ace-1072-4eca-8f5f-e648020662c8")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -19501,6 +21354,32 @@
 				)
 			)
 		)
+		(property "Link" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d651f29f-a5a0-465b-882b-9eab42244712")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3c2e7af0-cc6f-4db5-95d3-359acf784484")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/cd82bbbf-5b17-4a42-93af-53c7de8fcf86/40fd1c46-45b3-4cf1-89e4-0e2dc202ac2f")
 		(sheetname "/LCD and 7 Seg/")
@@ -19698,6 +21577,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "213e0d6d-842d-45d8-9805-5bd3f2fc9dee")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ef595c04-8e0e-4a73-9292-da34abcc29ef")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -19955,6 +21860,32 @@
 				)
 			)
 		)
+		(property "Link" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b265d969-12aa-49bc-a0b6-1b658957d468")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cc106ec4-8f5a-4972-9f87-3cee70211789")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/7697f8e3-48dd-4748-9cc7-06c00a117d90/53db749c-e2eb-4166-a5a0-1cd21e11a461")
 		(sheetname "/I2C/")
@@ -20154,6 +22085,32 @@
 				)
 			)
 		)
+		(property "Link" "https://www.thegioiic.com/tu-gom-0805-100nf-0-1uf-50v"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0eefd899-4862-4363-b186-94f7da1c141d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8fe51ae0-431f-48dd-9692-d881f5ec0573")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/314d1b3d-dcf4-4fc0-ae56-7710ff8db3a1/1bd67eec-cc12-4cd0-b6c5-04660eca5a24")
 		(sheetname "/GPIO/")
@@ -20284,7 +22241,7 @@
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 5 "Net-(C2-Pad2)")
+			(net 5 "Net-(BUTTON2-Pad2)")
 			(pintype "passive")
 			(uuid "abc3086f-dedf-4401-b975-fc8ef6da5a5d")
 		)
@@ -20349,6 +22306,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Link" "https://www.thegioiic.com/tu-gom-0805-100nf-0-1uf-50v"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6089a7ab-6693-4b50-ad7e-4d814f03b656")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "824ce07b-1a57-4137-b019-bb2254713a67")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -20552,6 +22535,32 @@
 				)
 			)
 		)
+		(property "Link" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e656d603-059d-485e-ae70-d1ade5907c38")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8a4a6eb5-3e45-48ad-a398-4d8a783bc84a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/7697f8e3-48dd-4748-9cc7-06c00a117d90/b833f00a-6915-4334-9e15-aebf2858b58d")
 		(sheetname "/I2C/")
@@ -20746,6 +22755,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "865a5076-e8f4-41e9-b789-571cf26e5c1a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "96953af8-e4c4-4a4f-9145-4d6ab80f938f")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -21005,6 +23040,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1fdb89cb-a41a-4e33-834e-a2c3d4cadee6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "295d5f4e-ebbc-4676-a655-a6b9a516f946")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1947de69-8431-4a18-891a-20bc2d5c5b10")
 			(effects
 				(font
 					(size 1 1)
@@ -21404,11 +23465,10 @@
 		(at 114.6625 129.08)
 		(descr "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
 		(tags "LED")
-		(property "Reference" "D3"
-			(at 0 -1.65 0)
+		(property "Reference" "LED2"
+			(at -3.9375 0.036 0)
 			(layer "F.SilkS")
-			(hide yes)
-			(uuid "b7edfc9d-7676-4c3d-b26f-c0a01f820d5a")
+			(uuid "53b22938-748c-4400-869f-356fe7c20221")
 			(effects
 				(font
 					(size 1 1)
@@ -21416,10 +23476,11 @@
 				)
 			)
 		)
-		(property "Value" "LED2"
+		(property "Value" "LED"
 			(at -4.2375 0.102 0)
 			(layer "F.SilkS")
-			(uuid "f85d9b9c-3070-4b00-a24b-ad50197f086d")
+			(hide yes)
+			(uuid "9379bac4-2fbf-4760-a6f7-0b300c2ec76f")
 			(effects
 				(font
 					(size 1 1)
@@ -21431,7 +23492,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b3d47e7b-3297-4142-ac72-73501cccfe8a")
+			(uuid "b884b8c0-974d-4d89-afc5-751693256cf8")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21443,7 +23504,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f5ec96f6-7cdb-4cb4-a211-ca526e2fe7d8")
+			(uuid "9d349469-5874-4b19-82db-2194e07051ce")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21457,6 +23518,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9b4f3e81-71e2-4be6-a3b1-03a8aea5f60b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b3158492-d840-4bab-81a6-9d3d32729311")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e827e3ab-7bba-4536-b01c-40c77c2b2460")
 			(effects
 				(font
 					(size 1 1)
@@ -21615,7 +23702,7 @@
 			(size 0.975 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 10 "Net-(D3-A)")
+			(net 10 "Net-(LED2-A)")
 			(pinfunction "A")
 			(pintype "passive")
 			(uuid "6b8fa71e-1fa4-477f-9498-a86e114f2cfe")
@@ -21681,6 +23768,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eff472d8-26ff-4b11-b25b-1aff52f5713e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9891822e-490f-4cad-bf14-da1572cc5202")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -21884,6 +23997,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aedd7414-8c0f-490f-9867-c09fbbab5402")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a82cc187-f085-42dd-93b2-5ac2181c8da8")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -22431,6 +24570,32 @@
 				)
 			)
 		)
+		(property "Link" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e64228bf-d7b2-4673-bb15-7958b829865f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fa2dcb44-0e76-454e-880b-384f6591b223")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/314d1b3d-dcf4-4fc0-ae56-7710ff8db3a1/4b0713d1-61a2-4f0c-a3fb-afebcb619ab2")
 		(sheetname "/GPIO/")
@@ -22552,7 +24717,7 @@
 			(size 1.025 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.243902)
-			(net 10 "Net-(D3-A)")
+			(net 10 "Net-(LED2-A)")
 			(pintype "passive")
 			(uuid "4a8d942e-082f-4967-b916-186fcad0015b")
 		)
@@ -22632,10 +24797,38 @@
 				(justify mirror)
 			)
 		)
+		(property "Link" "https://www.thegioiic.com/de-pin-cr1220-dan-smd"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "2c3bad45-fb24-4c2c-b201-851d8d16bf50")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Silk Label" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f847b331-241e-455e-a61d-6f91dd6a9ced")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/7697f8e3-48dd-4748-9cc7-06c00a117d90/7b1f8e4d-c91d-4213-9631-39ee405961e5")
 		(sheetname "/I2C/")
 		(sheetfile "I2C.kicad_sch")
-		(attr smd)
+		(attr smd dnp)
 		(fp_line
 			(start -4 -10)
 			(end -4 -9.2)
@@ -35477,6 +37670,14 @@
 		(uuid "a4fd9260-a521-49e7-bc5c-0fec0f5754aa")
 	)
 	(segment
+		(start 74.39205 136.13)
+		(end 78.86 136.13)
+		(width 0.304)
+		(layer "F.Cu")
+		(net 94)
+		(uuid "0f607b73-9993-4c9f-816b-28d86f4d9385")
+	)
+	(segment
 		(start 69.2643 130.3657)
 		(end 69.52 130.11)
 		(width 0.304)
@@ -35589,14 +37790,6 @@
 		(uuid "7a394d96-320d-4926-a74e-b665e5a197c4")
 	)
 	(segment
-		(start 75.86865 127.4674)
-		(end 75.86865 131.4474)
-		(width 0.152)
-		(layer "F.Cu")
-		(net 94)
-		(uuid "8872fcbd-da5b-41e5-a9d3-0843ddc9aec9")
-	)
-	(segment
 		(start 101.53885 131.53365)
 		(end 101.4425 131.63)
 		(width 0.304)
@@ -35637,20 +37830,20 @@
 		(uuid "ae41a014-211c-430f-9b0c-79e669f8d433")
 	)
 	(segment
-		(start 79.64 136.13)
-		(end 74.39205 136.13)
-		(width 0.304)
-		(layer "F.Cu")
-		(net 94)
-		(uuid "bc9d244f-aa3e-4db3-9b87-f381b875f61d")
-	)
-	(segment
 		(start 78.86 136.13)
 		(end 98.822218 136.13)
 		(width 0.304)
 		(layer "F.Cu")
 		(net 94)
 		(uuid "c47b2a54-8716-40b5-b95a-27594c9bed18")
+	)
+	(segment
+		(start 75.86865 131.4474)
+		(end 75.86865 127.4674)
+		(width 0.304)
+		(layer "F.Cu")
+		(net 94)
+		(uuid "cdfec0f1-54ee-4ec9-a2e4-23c79746766d")
 	)
 	(segment
 		(start 80.1275 131.42)

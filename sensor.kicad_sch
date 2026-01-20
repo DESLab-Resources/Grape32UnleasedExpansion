@@ -1401,6 +1401,24 @@
 				(hide yes)
 			)
 		)
+		(property "Link" ""
+			(at 144.78 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 144.78 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "c2162fae-9570-4267-a708-53de1c593053")
 		)
@@ -1670,6 +1688,24 @@
 				(hide yes)
 			)
 		)
+		(property "Link" ""
+			(at 172.72 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 172.72 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "f782efc2-1479-4a50-8302-bc5e84f11df6")
 		)
@@ -1809,6 +1845,24 @@
 				(hide yes)
 			)
 		)
+		(property "Link" ""
+			(at 144.78 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 144.78 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "4306d722-ac36-4386-87fc-693ceaf9ae84")
 		)
@@ -1880,6 +1934,23 @@
 		)
 		(property "Comment" "ADC1_IN2"
 			(at 114.554 99.822 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 104.14 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" "VAR RES"
+			(at 97.536 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
