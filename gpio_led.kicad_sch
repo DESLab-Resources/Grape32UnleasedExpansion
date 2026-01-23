@@ -3241,7 +3241,7 @@
 				(hide yes)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.thegioiic.com/led-xanh-la-0805-dan-smd-trong-suot-harvatek"
 			(at 77.47 78.74 0)
 			(effects
 				(font
@@ -3422,7 +3422,7 @@
 				(hide yes)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.thegioiic.com/led-xanh-la-0805-dan-smd-trong-suot-harvatek"
 			(at 77.47 66.04 0)
 			(effects
 				(font
@@ -3517,7 +3517,7 @@
 				(hide yes)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.thegioiic.com/led-xanh-la-0805-dan-smd-trong-suot-harvatek"
 			(at 77.47 41.91 0)
 			(effects
 				(font
@@ -3778,7 +3778,7 @@
 				(hide yes)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.thegioiic.com/nut-nhan-3x6mm-cao-5mm-2-chan-smd-dau-trang"
 			(at 125.73 128.27 90)
 			(effects
 				(font
@@ -3865,7 +3865,7 @@
 				(hide yes)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.thegioiic.com/nut-nhan-3x6mm-cao-5mm-2-chan-smd-dau-trang"
 			(at 220.98 129.54 90)
 			(effects
 				(font
@@ -4045,7 +4045,7 @@
 				(hide yes)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.thegioiic.com/led-xanh-la-0805-dan-smd-trong-suot-harvatek"
 			(at 77.47 53.34 0)
 			(effects
 				(font
@@ -4391,7 +4391,7 @@
 				(hide yes)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.thegioiic.com/led-rgb-0606-dan-smd-trong-suot"
 			(at 149.86 59.69 0)
 			(effects
 				(font
@@ -5252,7 +5252,7 @@
 				(hide yes)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.thegioiic.com/nut-nhan-3x6mm-cao-5mm-2-chan-smd-dau-trang"
 			(at 173.99 129.54 90)
 			(effects
 				(font
@@ -5665,7 +5665,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "aeae56c8-ae17-40a0-bd95-8f9e503b65d1")
 		(property "Reference" "Q1"
@@ -5740,7 +5740,7 @@
 				(hide yes)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.thegioiic.com/bss138lt1g-mosfet-kenh-n-50v-200ma-sot-23"
 			(at 231.14 60.96 0)
 			(effects
 				(font
@@ -5783,7 +5783,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "afbaf482-934d-41d0-b3dc-89754ebc5d5c")
 		(property "Reference" "R9"
@@ -5871,7 +5871,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "b47796ba-e45a-4595-82a2-1ee79095afb1")
 		(property "Reference" "BZ1"
@@ -6436,7 +6436,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "ddf152b8-412e-48bb-9f70-d5b3162906ba")
 		(property "Reference" "R8"

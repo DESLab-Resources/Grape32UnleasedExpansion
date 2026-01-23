@@ -2526,7 +2526,7 @@
 				(hide yes)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.thegioiic.com/thach-anh-32-768khz-3x8mm"
 			(at 41.91 106.68 90)
 			(effects
 				(font
@@ -3089,7 +3089,7 @@
 				(hide yes)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.thegioiic.com/ds1307z-ic-rtc-clock-calendar-56b-8-soic"
 			(at 73.66 104.14 0)
 			(effects
 				(font
@@ -3281,7 +3281,7 @@
 				(hide yes)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.thegioiic.com/at24c04c-sshm-t-ic-eeprom-4kbit-8-soic"
 			(at 180.34 106.68 0)
 			(effects
 				(font
