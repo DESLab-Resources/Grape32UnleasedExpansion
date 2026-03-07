@@ -548,7 +548,7 @@
       "idf": "",
       "netlist": "",
       "plot": ".build/gerber/cxt_24_01_2026/",
-      "pos_files": "",
+      "pos_files": ".build/pickandplace/",
       "specctra_dsn": "",
       "step": "",
       "svg": "",
@@ -561,10 +561,10 @@
     "bom_export_filename": "${PROJECTNAME}.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
-      "field_delimiter": ",",
+      "field_delimiter": ";",
       "keep_line_breaks": false,
       "keep_tabs": false,
-      "name": "CSV",
+      "name": "---",
       "ref_delimiter": ",",
       "ref_range_delimiter": "",
       "string_delimiter": "\""

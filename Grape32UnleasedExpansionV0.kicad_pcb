@@ -3840,15 +3840,15 @@
 			(uuid "a3b2f941-9a1a-4e7c-bda9-5f480a3be545")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_2x19_P2.54mm_Vertical.step"
+		(model "${KICAD9_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_Female_1x38_P2.54mm_Vertical.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 3 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz 180 -0 90)
 			)
 		)
 	)
@@ -4537,15 +4537,15 @@
 			(uuid "71e03e59-d06b-4f02-8809-18c56d6aed5d")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_2x19_P2.54mm_Vertical.step"
+		(model "${KICAD9_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_Female_1x38_P2.54mm_Vertical.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 2 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -180 -0 90)
 			)
 		)
 	)
