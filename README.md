@@ -6,7 +6,7 @@
 
 # PCB Order with Material Welding
 
-- Factory: [CXTVN](https://machin.cxtvn.com)
+- Factory: [CXTVN](https://hanlap.cxtvn.com/)
 - Gerber file: [Grape32UnleasedExpansionV1_gerber.zip](https://github.com/DESLab-Resources/Grape32UnleasedExpansion/releases/latest)
 - Example Order:
 <img width="1900" height="951" alt="image" src="https://github.com/user-attachments/assets/847a1f44-d156-489e-951b-d44f912e2674" />
