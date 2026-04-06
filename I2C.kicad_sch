@@ -10,183 +10,6 @@
 		(rev "0")
 	)
 	(lib_symbols
-		(symbol "Device:Battery_Cell"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "BT"
-				(at 2.54 2.54 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "Battery_Cell"
-				(at 2.54 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 1.524 90)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 1.524 90)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Single-cell battery"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "battery cell"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "Battery_Cell_0_1"
-				(rectangle
-					(start -2.286 1.778)
-					(end 2.286 1.524)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start -1.524 1.016)
-					(end 1.524 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 1.778) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0.762) (xy 0 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 3.048) (xy 1.778 3.048)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 3.556) (xy 1.27 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Battery_Cell_1_1"
-				(pin passive line
-					(at 0 5.08 270)
-					(length 2.54)
-					(name "+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -2.54 90)
-					(length 2.54)
-					(name "-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -1562,12 +1385,6 @@
 		(uuid "4ed53469-400a-4c4a-9698-dd7c9821466a")
 	)
 	(junction
-		(at 73.66 93.98)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1660faa5-cb66-46df-b787-04469760dd67")
-	)
-	(junction
 		(at 166.37 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1578,12 +1395,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5627c722-bedc-45bc-9d53-38ad75da4768")
-	)
-	(junction
-		(at 73.66 115.57)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "60ad007f-b53f-4dc7-8a05-9d7b6985b7ff")
 	)
 	(junction
 		(at 242.57 91.44)
@@ -1619,7 +1430,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 114.3) (xy 73.66 115.57)
+			(xy 73.66 114.3) (xy 73.66 116.84)
 		)
 		(stroke
 			(width 0)
@@ -1646,16 +1457,6 @@
 			(type default)
 		)
 		(uuid "1d854fca-5c63-47f0-afb0-d1cc1ce86453")
-	)
-	(wire
-		(pts
-			(xy 73.66 93.98) (xy 110.49 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "218b3809-f77c-47c4-ad17-fa45044c24d6")
 	)
 	(wire
 		(pts
@@ -1829,16 +1630,6 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 115.57) (xy 73.66 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7b8a67d6-691e-42c5-b012-2a2b8db1ec2d")
-	)
-	(wire
-		(pts
 			(xy 41.91 111.76) (xy 41.91 110.49)
 		)
 		(stroke
@@ -1846,16 +1637,6 @@
 			(type default)
 		)
 		(uuid "81c5405f-4f64-43c2-9f9f-ded063514b11")
-	)
-	(wire
-		(pts
-			(xy 73.66 115.57) (xy 110.49 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "83d63cc1-7c68-4f80-a5f0-cfa1530bd671")
 	)
 	(wire
 		(pts
@@ -1889,16 +1670,6 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 107.95) (xy 110.49 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a3aad8fb-ae49-486b-8fa6-180c21394689")
-	)
-	(wire
-		(pts
 			(xy 52.07 101.6) (xy 52.07 106.68)
 		)
 		(stroke
@@ -1926,16 +1697,6 @@
 			(type default)
 		)
 		(uuid "afe7a5b7-337e-4e7a-bce4-6c23bf925e62")
-	)
-	(wire
-		(pts
-			(xy 110.49 100.33) (xy 110.49 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b567cdbd-ca38-4a65-9f70-de39203067a5")
 	)
 	(wire
 		(pts
@@ -2791,94 +2552,6 @@
 			(project "Grape32UnleasedExpansionV0"
 				(path "/fede4f70-0c6a-45b2-b834-d6b4fb2024b6/7697f8e3-48dd-4748-9cc7-06c00a117d90"
 					(reference "R32")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:Battery_Cell")
-		(at 110.49 105.41 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp yes)
-		(fields_autoplaced yes)
-		(uuid "7b1f8e4d-c91d-4213-9631-39ee405961e5")
-		(property "Reference" "BT1"
-			(at 114.3 102.2984 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "CR1220 3V"
-			(at 114.3 104.8384 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Grape32UnleasedExpansion:HARWIN_S8411-45R"
-			(at 110.49 103.886 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 110.49 103.886 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Single-cell battery"
-			(at 110.49 105.41 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Link" "https://www.thegioiic.com/de-pin-cr1220-dan-smd"
-			(at 110.49 105.41 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Silk Label" ""
-			(at 110.49 105.41 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "cf8bb7d1-c786-4934-a727-451e5e2859ab")
-		)
-		(pin "2"
-			(uuid "f3ebd146-102a-4a81-ba13-71f01149aad5")
-		)
-		(instances
-			(project ""
-				(path "/fede4f70-0c6a-45b2-b834-d6b4fb2024b6/7697f8e3-48dd-4748-9cc7-06c00a117d90"
-					(reference "BT1")
 					(unit 1)
 				)
 			)

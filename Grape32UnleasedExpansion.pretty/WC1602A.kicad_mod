@@ -328,14 +328,6 @@
 		(uuid "7d6b6865-5f46-4943-9866-108ba627b66e")
 	)
 	(pad "" thru_hole circle
-		(at -5.4991 31.0007)
-		(size 3.3 3.3)
-		(drill 2.8)
-		(layers "*.Cu" "*.Mask")
-		(remove_unused_layers no)
-		(uuid "8ecbe0d5-53b9-43e0-9981-c26113cf0fb4")
-	)
-	(pad "" thru_hole circle
 		(at 69.49948 31.0007)
 		(size 3.3 3.3)
 		(drill 2.8)

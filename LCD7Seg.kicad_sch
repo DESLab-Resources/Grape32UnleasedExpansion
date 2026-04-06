@@ -11,206 +11,6 @@
 		(company "DESLab")
 	)
 	(lib_symbols
-		(symbol "Connector_Generic:Conn_01x04"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "J"
-				(at 0 5.08 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x04"
-				(at 0 -7.62 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "Conn_01x04_1_1"
-				(rectangle
-					(start -1.27 3.81)
-					(end 1.27 -6.35)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start -1.27 2.667)
-					(end 0 2.413)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -4.953)
-					(end 0 -5.207)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 2.54 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -5.08 0)
-					(length 3.81)
-					(name "Pin_4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -2670,16 +2470,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Use this, if use 3.3V LCD"
-		(exclude_from_sim no)
-		(at 30.226 92.964 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "08d039ab-6049-48c4-8028-8959f9fc24a6")
-	)
 	(text "LCD 1602"
 		(exclude_from_sim no)
 		(at 22.86 82.296 0)
@@ -2709,16 +2499,6 @@
 			)
 		)
 		(uuid "5d00e964-f990-4de8-abd6-7864b5f771c4")
-	)
-	(text "Use this, if use 5V LCD"
-		(exclude_from_sim no)
-		(at 91.948 92.964 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "bb15aa4a-1385-4a63-9ba1-283c15fd39f2")
 	)
 	(junction
 		(at 233.68 102.87)
@@ -2779,6 +2559,10 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f59b17aa-6d51-44f1-8cfb-30d87805fdfe")
+	)
+	(no_connect
+		(at 38.1 106.68)
+		(uuid "dcd4ff8d-79d4-4649-9d71-2f8c548c58ee")
 	)
 	(wire
 		(pts
@@ -3052,6 +2836,16 @@
 	)
 	(wire
 		(pts
+			(xy 76.2 104.14) (xy 78.74 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d8d0ded-e364-445d-80c1-0dc063fb2cbb")
+	)
+	(wire
+		(pts
 			(xy 229.87 45.72) (xy 234.95 45.72)
 		)
 		(stroke
@@ -3099,6 +2893,16 @@
 			(type default)
 		)
 		(uuid "4a7c7191-fade-4e08-a7ae-af80148a27c2")
+	)
+	(wire
+		(pts
+			(xy 88.9 101.6) (xy 91.44 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c8b15f1-2f13-4448-bcec-2169b94f0b78")
 	)
 	(wire
 		(pts
@@ -4701,73 +4505,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VDD")
-		(at 38.1 101.6 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "13c28e9f-eb61-47a6-85ad-f209e2da0bd1")
-		(property "Reference" "#PWR013"
-			(at 34.29 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "VDD_LCD"
-			(at 41.91 101.5999 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 38.1 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 38.1 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VDD\""
-			(at 38.1 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "55e231e5-b990-447e-a392-094ea98df7a2")
-		)
-		(instances
-			(project ""
-				(path "/fede4f70-0c6a-45b2-b834-d6b4fb2024b6/cd82bbbf-5b17-4a42-93af-53c7de8fcf86"
-					(reference "#PWR013")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Display_Character:CA56-12EWA")
 		(at 102.87 157.48 0)
 		(unit 1)
@@ -5316,8 +5053,106 @@
 		)
 	)
 	(symbol
+		(lib_id "Switch:SW_DPDT_x2")
+		(at 83.82 104.14 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "39197966-7b86-4a3a-abef-f334ddceca84")
+		(property "Reference" "SW1"
+			(at 83.82 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LCD"
+			(at 83.82 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Grape32UnleasedExpansion:SW_SS12D07VG4"
+			(at 83.82 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 83.82 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Switch, dual pole double throw, separate symbols"
+			(at 83.82 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Link" "https://www.thegioiic.com/ss-12d07vg4-cong-tac-truot-5-chan-xuyen-lo-on-on-2p2t-0-5a"
+			(at 83.82 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Silk Label" ""
+			(at 83.82 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "2ac4929a-a3f4-49b3-bf33-d19ce95e7c16")
+		)
+		(pin "4"
+			(uuid "71d6b3e4-48b0-4131-8bb1-a1a66cb26b44")
+		)
+		(pin "5"
+			(uuid "a1f5adb2-16c8-4bb8-9c18-9099ef477ac9")
+		)
+		(pin "6"
+			(uuid "c8422675-2819-4f5a-90ea-ef3f2bfca123")
+		)
+		(pin "3"
+			(uuid "61afca7e-78ea-4dd4-b2d9-d1840c5c46bc")
+		)
+		(pin "1"
+			(uuid "227cca59-56f6-447a-96b0-d035d84902a1")
+		)
+		(instances
+			(project "Grape32UnleasedExpansionV0"
+				(path "/fede4f70-0c6a-45b2-b834-d6b4fb2024b6/cd82bbbf-5b17-4a42-93af-53c7de8fcf86"
+					(reference "SW1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
-		(at 90.17 99.06 90)
+		(at 91.44 101.6 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5326,7 +5161,7 @@
 		(fields_autoplaced yes)
 		(uuid "3a49557d-e2db-46df-81cc-e467b09ed3e7")
 		(property "Reference" "#PWR045"
-			(at 93.98 99.06 0)
+			(at 87.63 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5335,7 +5170,7 @@
 			)
 		)
 		(property "Value" "5V"
-			(at 86.36 99.0599 90)
+			(at 95.25 101.5999 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5344,7 +5179,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 90.17 99.06 0)
+			(at 91.44 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5353,7 +5188,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 90.17 99.06 0)
+			(at 91.44 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5362,7 +5197,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 90.17 99.06 0)
+			(at 91.44 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6164,73 +5999,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VDD")
-		(at 90.17 101.6 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7b76b022-c8fe-405c-9022-1b44c13d5ed1")
-		(property "Reference" "#PWR046"
-			(at 93.98 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "VDD_7SEG"
-			(at 86.36 101.5999 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 90.17 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 90.17 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VDD\""
-			(at 90.17 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "f33a75ae-0f78-42c1-9396-b8c7b66449ad")
-		)
-		(instances
-			(project "Grape32UnleasedExpansionV0"
-				(path "/fede4f70-0c6a-45b2-b834-d6b4fb2024b6/cd82bbbf-5b17-4a42-93af-53c7de8fcf86"
-					(reference "#PWR046")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_US")
 		(at 67.31 45.72 270)
 		(unit 1)
@@ -6334,7 +6102,7 @@
 				)
 			)
 		)
-		(property "Value" "7SEG <=> LCD"
+		(property "Value" "7SEG"
 			(at 30.48 97.79 0)
 			(effects
 				(font
@@ -6391,13 +6159,13 @@
 			(uuid "4baef51d-cc90-4837-9474-9b9102ae5b84")
 		)
 		(pin "4"
-			(uuid "71d6b3e4-48b0-4131-8bb1-a1a66cb26b44")
+			(uuid "71d6b3e4-48b0-4131-8bb1-a1a66cb26b45")
 		)
 		(pin "5"
-			(uuid "a1f5adb2-16c8-4bb8-9c18-9099ef477ac9")
+			(uuid "a1f5adb2-16c8-4bb8-9c18-9099ef477aca")
 		)
 		(pin "6"
-			(uuid "c8422675-2819-4f5a-90ea-ef3f2bfca123")
+			(uuid "c8422675-2819-4f5a-90ea-ef3f2bfca124")
 		)
 		(pin "3"
 			(uuid "819d6136-acbe-4b8b-9735-ac3740a8ce2f")
@@ -6416,7 +6184,7 @@
 	)
 	(symbol
 		(lib_id "power:VDD")
-		(at 38.1 106.68 270)
+		(at 22.86 104.14 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6425,7 +6193,7 @@
 		(fields_autoplaced yes)
 		(uuid "8c5bbf42-7e07-4630-ab49-d49a1fedbf48")
 		(property "Reference" "#PWR014"
-			(at 34.29 106.68 0)
+			(at 26.67 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6434,16 +6202,15 @@
 			)
 		)
 		(property "Value" "VDD_7SEG"
-			(at 41.91 106.6799 90)
+			(at 21.59 101.6 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 38.1 106.68 0)
+			(at 22.86 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6452,7 +6219,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 38.1 106.68 0)
+			(at 22.86 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6461,7 +6228,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VDD\""
-			(at 38.1 106.68 0)
+			(at 22.86 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6804,91 +6571,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x04")
-		(at 95.25 99.06 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp yes)
-		(uuid "a44d1b08-4387-4107-be51-62574f40a059")
-		(property "Reference" "J3"
-			(at 97.79 99.0599 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x04"
-			(at 97.79 101.5999 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
-			(at 95.25 99.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 95.25 99.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 95.25 99.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Silk Label" "VDD <=> 7SEG"
-			(at 106.68 104.394 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "8fc7d7de-a968-44ac-8e8e-e76f086692c8")
-		)
-		(pin "4"
-			(uuid "75d74f74-ff79-4b3b-9ebd-c6b123f51baf")
-		)
-		(pin "1"
-			(uuid "fe48aa11-bbac-47a4-9e96-7b45c8793a0a")
-		)
-		(pin "2"
-			(uuid "be5d9034-45b9-4b0f-b50f-cb839b0de51b")
-		)
-		(instances
-			(project ""
-				(path "/fede4f70-0c6a-45b2-b834-d6b4fb2024b6/cd82bbbf-5b17-4a42-93af-53c7de8fcf86"
-					(reference "J3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:VDD")
-		(at 90.17 96.52 90)
+		(at 76.2 104.14 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6897,7 +6581,7 @@
 		(fields_autoplaced yes)
 		(uuid "a6534c8a-d9e9-48ec-b4ba-79f94cc56d29")
 		(property "Reference" "#PWR047"
-			(at 93.98 96.52 0)
+			(at 80.01 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6906,7 +6590,7 @@
 			)
 		)
 		(property "Value" "VDD_LCD"
-			(at 86.36 96.5199 90)
+			(at 72.39 104.1399 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6915,7 +6599,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 90.17 96.52 0)
+			(at 76.2 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6924,7 +6608,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 90.17 96.52 0)
+			(at 76.2 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6933,7 +6617,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VDD\""
-			(at 90.17 96.52 0)
+			(at 76.2 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7414,73 +7098,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VDD")
-		(at 90.17 104.14 90)
-		(mirror x)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "e376e92c-54ac-432e-a8e0-1edb13ded667")
-		(property "Reference" "#PWR048"
-			(at 93.98 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "3V3"
-			(at 86.36 104.1401 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 90.17 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 90.17 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VDD\""
-			(at 90.17 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "09797331-6b21-4c7a-b842-0fa4a94b56fa")
-		)
-		(instances
-			(project "Grape32UnleasedExpansionV0"
-				(path "/fede4f70-0c6a-45b2-b834-d6b4fb2024b6/cd82bbbf-5b17-4a42-93af-53c7de8fcf86"
-					(reference "#PWR048")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Display_Character:WC1602A")
 		(at 49.53 53.34 0)
 		(unit 1)
@@ -7701,7 +7318,7 @@
 	)
 	(symbol
 		(lib_id "power:VDD")
-		(at 22.86 104.14 90)
+		(at 38.1 101.6 270)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7710,7 +7327,7 @@
 		(dnp no)
 		(uuid "f216c383-c716-462d-b100-c1e19d96eecb")
 		(property "Reference" "#PWR044"
-			(at 26.67 104.14 0)
+			(at 34.29 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7719,7 +7336,7 @@
 			)
 		)
 		(property "Value" "3V3"
-			(at 19.05 104.1401 90)
+			(at 41.91 101.5999 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7728,7 +7345,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 22.86 104.14 0)
+			(at 38.1 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7737,7 +7354,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 22.86 104.14 0)
+			(at 38.1 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7746,7 +7363,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VDD\""
-			(at 22.86 104.14 0)
+			(at 38.1 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
